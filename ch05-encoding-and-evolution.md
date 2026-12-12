@@ -1,15 +1,16 @@
-# DDIA Chapter 4：数据编码与演化
+# DDIA Chapter 5：编码与演化——阶段性学习记录
 ## Encoding and Evolution — 学习记录与阶段性总结
 
 > **学习方式：** 问答式学习（Question-driven Learning）
 >
-> **主要参考资料：** Martin Kleppmann, *Designing Data-Intensive Applications*, First Edition, Chapter 4, “Encoding and Evolution”.
+> **主要参考资料：** Martin Kleppmann, *Designing Data-Intensive Applications*, Second Edition, Chapter 5, “Encoding and Evolution”.
 >
 > **内容组成：**
 > - Part I：我本人的原始问题、推理与学习过程记录。
 > - Part II：由 GPT 根据学习对话整理生成的阶段性知识总结。
 >
 > **说明：** 本章学习采用作者提出问题、分享个人理解，由 AI 提供解释、概念校验和延伸分析的方式进行。Part I 尽量保留原始思考过程；Part II 由 GPT 辅助整理生成，并经我本人审阅。AI 生成内容可能存在事实错误、概念误解或推理缺陷，本文不构成权威技术资料，读者应结合原始文献及其他可靠资料独立核验。
+> **学习进度说明：** 本文涉及 DDIA 第二版第五章的部分内容，但作者目前尚未对该章进行系统、深入的学习。相关内容仍属于初步探索与阶段性整理，后续将在正式阅读和学习过程中逐步补充、修订与完善。
 
 ---
 
@@ -592,10 +593,10 @@ V1 数据 → 转换为 V2 表示 → 新业务逻辑读取
 
 ### 主要参考资料
 
-Martin Kleppmann, *Designing Data-Intensive Applications*, First Edition, Chapter 4: “Encoding and Evolution”, O’Reilly Media, 2017.
+Martin Kleppmann and Chris Riccomini, *Designing Data-Intensive Applications*, Second Edition, Chapter 5: “Encoding and Evolution”, O’Reilly Media, 2026.
 
-- [O’Reilly — Designing Data-Intensive Applications](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/)
-- [DDIA 中文阅读入口](https://ddia.vonng.com/v1/en/)
+- https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/ch05.html
+- [DDIA 中文阅读入口] https://ddia.vonng.com/
 
 ### 内容归属与 AI 使用说明
 
